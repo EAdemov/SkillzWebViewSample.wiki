@@ -1,5 +1,3 @@
-Domain layer
-
 - [Entity](#entity)
 - [Repository Interface](#repository-interface)
 
