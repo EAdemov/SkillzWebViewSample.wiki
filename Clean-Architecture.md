@@ -1,0 +1,1 @@
+Brief explanation and guidelines for clean architecture pattern
